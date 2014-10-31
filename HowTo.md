@@ -4,11 +4,15 @@ In Kudocracy, *Personas* (visitors) vote on *propositions* to express an "_agree
 
 A persona is a visitor with a twitter name. At this point there is no control of who the personas actually are.
 
+### Alias
+
+On the login page, the 'alias' is some text that will be displayed next to your name. It can be you full name, or a nick name or whatever you want. Please use _ for spaces.
+
 ## Tags
 
 In addition to voting, visitors can create new propositions and attach *tags* to classify propositions.
 
-To limit abuses, visitors can vote "protest". If there exists more "protest" votes than any other orientation, the involved tag or proposition is filtered out. Note: use the "_#abuse_" tag to search for such cases.
+To limit abuses, visitors can vote "protest". If there exists more "protest" votes than any other orientation, the involved tag or proposition is filtered out. Note: use the _#abuse_ tag to search for such cases.
 
 ## Delegations
 
