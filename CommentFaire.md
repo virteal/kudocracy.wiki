@@ -1,0 +1,1 @@
+Désolé, pour l'instant seule la version anglaise existe. [version anglaise](https://github.com/virteal/kudocracy/wiki/HowTo).
