@@ -32,7 +32,7 @@ Quand on organise un "scrutin", il y a généralement un date limite et une list
 
 Un domaine est typiquement un groupe, défini par un profil Twitter. Le nom du domaine est le nom twitter.
 
-Pour créer un domaine, tagger un visiteur avec le tag #domain dans le domaine principal. Ensuite, connecter vous avec le nom twitter du domaine. Dans la passage "à votre sujet" il y aura alors un lien "sécurité".
+Pour créer un domaine, tagger un visiteur avec le tag #domain dans le domaine principal. Ensuite, connectez vous avec le nom twitter du domaine. Dans la page "à votre sujet" il y aura alors un lien "sécurité".
 
 Ce lien pointe vers une page où des autorisations pour les applications Twitter sont spécifiées. Merci de créer l'application twitter (http://apps.twitter.com) pour créer des "tokens". Validez les autorisations en "lecture, écriture et message direct" puis copiez le 4 informations secrètes.
 
