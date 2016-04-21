@@ -18,7 +18,7 @@ Pour limiter les abus, les visiteurs peuvent émettre des votes de _protestation
 
 ## Délégations
 
-Les visiteurs peuvent voter soit directement soit indirectement quand ils délèguent. La délégation n'est pas globale, elle porte sur des propositions à propos de catégories définies par des tags. Par exmple "@pierre #environnement + #fiscal" déléguerait typiquement à Pierre au sujet des propositions à propos des aspects fiscaux des politiques environnementales (en supposant que ces propositions soient taggées correctement).
+Les visiteurs peuvent voter soit directement soit indirectement quand ils délèguent. La délégation n'est pas globale, elle porte sur des propositions à propos de catégories définies par des tags. Par exemple "@pierre #environnement + #fiscal" déléguerait typiquement à Pierre au sujet des propositions à propos des aspects fiscaux des politiques environnementales (en supposant que ces propositions soient taggées correctement).
 
 Il est possible de supplanter un vote indirect par un vote direct, n'importe quand. Il est aussi possible de changer d'avis à n'importe quel moment au sujet d'un vote antérieur.
 
@@ -46,7 +46,7 @@ Pour permettre à des curateurs de changer des tags (en sus des auteurs des prop
 
 Les membres d'un domaine peuvent envoyer des tweets ou des messages directs pour se connecter, voter ou déléguer. Ces tweets doivent simplement commencer par "kudo" ou "kudocracy".
 
-Example:
+Exemple:
 -  "kudo login" => un message direct avec lien pour se connecter arrive en réponse.
 -  "kudo accord #une_prop" => pour voter sur une proposition 
 -  "kudo deleger @qqun #untag" => pour établir une délégation
