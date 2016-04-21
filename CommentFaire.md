@@ -44,12 +44,12 @@ Pour permettre à des curateurs de changer des tags (en sus des auteurs des prop
 
 ## Twitter command line (CLI)
 
-Les membres d'une domaine peuvent envoyer des tweets ou des messages directs pour se connecter, voter ou déléguer. Ces tweets doivent simplement commencer par "kudo" ou "kudocracy".
+Les membres d'un domaine peuvent envoyer des tweets ou des messages directs pour se connecter, voter ou déléguer. Ces tweets doivent simplement commencer par "kudo" ou "kudocracy".
 
 Example:
-  "kudo login" => un message direct avec lien pour se connecter arrive en réponse.
-  "kudo accord #une_prop" => pour voter sur une proposition 
-  "kudo deleger @qqun #untag" => pour établir une délégation
+-  "kudo login" => un message direct avec lien pour se connecter arrive en réponse.
+-  "kudo accord #une_prop" => pour voter sur une proposition 
+-  "kudo deleger @qqun #untag" => pour établir une délégation
 
 Note: les tweets sont publics, les messages directes sont privés. 
 
