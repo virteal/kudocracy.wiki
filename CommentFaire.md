@@ -8,23 +8,23 @@ Une persona est un visiteur, doté d'un nom Twitter. Pour l'instant il n'y a pas
 
 ### Alias
 
-Sur la page de connexion, le champ 'alias' est un texte qui sera affiché à coté de votre nom twitter. Ca peut être votre nom complet un surnom ou ce que vous voulez. Merci d'utiliser _ à la place des espaces éventuels.
+Sur la page de connexion, le champ 'alias' est un texte qui sera affiché à coté de votre nom twitter. Ca peut être votre nom complet, un surnom ou ce que vous voulez. Merci d'utiliser _ à la place des espaces éventuels.
 
 ## Tags
 
-En plus de voter, les visiteurs peuvent créer des proposistions et leur attacher des *tags* pour les classer.
+En plus de voter, les visiteurs peuvent créer des propositions et leur attacher des *tags* pour les classer.
 
-Pour limiter les abus, les visiteurs peuvent émettre des votes de _protestation_. Si de tels protestations domine, le tag ou la proposition concernées est filtrée. Note : utilisez le tag _#abus_ pour trouver de tels cas.
+Pour limiter les abus, les visiteurs peuvent émettre des votes de _protestation_. Si de tels protestations dominent, le tag ou la proposition concernée est filtrée. Note : utilisez le tag _#abus_ pour retrouver de tels cas.
 
-## Délegations
+## Délégations
 
-Les visiteurs peuvent voter soit directement soit indirectement quand ils délèguent. La délégation n'est pas globale, elle porte sur des propositions à propos de catégories définies par des tags. Par exmple "@pierre #environnement + #fiscal" délèguerait typiquement à Pierre au sujet des propositions à propos des aspects fiscaux des politiques environnementales (en supposant que ces propositions soient taggées correctement).
+Les visiteurs peuvent voter soit directement soit indirectement quand ils délèguent. La délégation n'est pas globale, elle porte sur des propositions à propos de catégories définies par des tags. Par exmple "@pierre #environnement + #fiscal" déléguerait typiquement à Pierre au sujet des propositions à propos des aspects fiscaux des politiques environnementales (en supposant que ces propositions soient taggées correctement).
 
 Il est possible de supplanter un vote indirect par un vote direct, n'importe quand. Il est aussi possible de changer d'avis à n'importe quel moment au sujet d'un vote antérieur.
 
 ## Votes
 
-Quand un visiteur émet un vote, le vote est valide pour un certain temps, un an par défaut. Quand ce délai arrive à expiration, le vote expire lui aussi et disparait.
+Quand un visiteur émet un vote, le vote est valide pour un certain temps, un an par défaut. Quand ce délai arrive à expiration, le vote expire lui aussi et disparaît.
 
 Quand on organise un "scrutin", il y a généralement un date limite et une liste de qui peut voter. Cette liste constitue "l'électorat".
 
@@ -38,7 +38,7 @@ Ce lien pointe vers une page où des autorisations pour les applications Twitter
 
 La case à cocher "public" indique qui peut entrer dans le domaine. Quand le domaine est privé, seuls ceux qui sont "suivis" (followers) peuvent entrer.
 
-Pour restreindre qui peut voter (tant dans les domaines privés que publics), merci créer un liste twitter nommée "Kudocracy".
+Pour restreindre qui peut voter (tant dans les domaines privés que publics), merci créer une liste twitter nommée "Kudocracy".
 
 Pour permettre à des curateurs de changer des tags (en sus des auteurs des propositions), merci de créer une liste "Kudocracy curators" (en cours de construction).
 
@@ -62,4 +62,3 @@ Quand un commentaire se termine par **...** la suite n'est affichée que dans la
 ### Commentaires internationaux
 
 Pour fournir des commentaires dans plusieurs langues, ajouter **i18n en** devant chaque section. Merci d'utiliser _i18n en_ pour l'anglais, _i18n fr_ pour le français, _i18 it_ pour l'italien, etc. La première section est la section par défaut, elle est utilisée quand aucune section ne correspond à la langue du visiteur.
-
